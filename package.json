@@ -1,0 +1,21 @@
+{
+  "name": "voice_agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build-ui": "cd agent-ui && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "twilio": "^5.8.0",
+    "ws": "^8.18.3"
+  }
+}
